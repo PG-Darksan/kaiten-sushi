@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>回転寿司チェーン徹底比較ナビ【2026年最新】スシロー・はま寿司・くら寿司・魚べい・かっぱ寿司・銚子丸</title>
+  <meta
+    name="description"
+    content="スシロー、はま寿司、くら寿司、魚べい（元気寿司）、かっぱ寿司、すし銚子丸の6大回転寿司チェーンを最新2026年決算データで徹底比較。売上高・営業利益・営業利益率・ROE・国内外店舗数・価格帯・独自の強みをインタラクティブなグラフと2社直接対決でわかりやすく可視化。"
+  />
+  <meta property="og:title" content="回転寿司チェーン徹底比較ナビ【2026年最新決算・店舗数・強み】" />
+  <meta
+    property="og:description"
+    content="スシロー・はま寿司・くら寿司・魚べい・かっぱ寿司・銚子丸の売上高・利益・店舗数・強みを一目で比較できるインタラクティブ業界分析サイト。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pg-darksan.github.io/kaiten-sushi/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body id="top">
+  <!-- Sticky Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="回転寿司チェーン比較ナビ トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">回転寿司チェーン比較ナビ</span>
+          <span class="brand-sub">Kaiten-Sushi Industry Atlas 2026</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#ranking">総合比較表</a>
+        <a href="#charts">グラフ分析</a>
+        <a href="#versus">2社直接対決</a>
+        <a href="#profiles">企業プロファイル</a>
+        <a href="#finder">おすすめ診断</a>
+        <a href="#insights">業界構造</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-visitor-pill" title="累計来客数（Abacusリアルタイム集計）" aria-label="累計来客数">
+          <span class="vc-live-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="vc-label-text">来客</span>
+          <strong id="header-visitor-count">—</strong>
+        </div>
+
+        <button type="button" class="icon-btn" id="search-open-btn" aria-label="クイック検索を開く">
+          <span>検索</span>
+          <span class="kbd-hint">/</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle-btn" aria-pressed="false" aria-label="配色の切り替え">
+          <span id="theme-toggle-label">夜モード</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="メニューを開閉"
+        >
+          メニュー
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="モバイルナビゲーション">
+      <a href="#ranking">総合比較表</a>
+      <a href="#charts">グラフ分析</a>
+      <a href="#versus">2社直接対決</a>
+      <a href="#profiles">企業プロファイル</a>
+      <a href="#finder">おすすめ診断</a>
+      <a href="#insights">業界構造</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">2026 INDUSTRY BENCHMARK · 6 MAJOR CHAINS</p>
+          <h1>スシロー・はま寿司・くら寿司…<br />回転寿司6大チェーンを、数字と強みで徹底比較。</h1>
+          <p class="hero-lead">
+            主要回転寿司チェーン6社（<strong>スシロー・はま寿司・くら寿司・魚べい（元気寿司）・かっぱ寿司・すし銚子丸</strong>）の最新決算（売上高・営業利益・利益率・ROE・自己資本比率）、国内外の店舗網、価格帯、注文DX、独自の強みと課題を一次IR資料ベースで体系化しました。投資・業界研究にも、今日のお店選びにも役立ちます。
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#ranking">総合比較表を見る ↓</a>
+            <a class="btn btn-secondary" href="#versus">2社を直接対決させる</a>
+            <a class="btn btn-secondary" href="#finder">おすすめ診断へ</a>
+          </div>
+          <p class="hero-meta-note">
+            収録データ基準：各社最新通期決算短信・有価証券報告書・2026年下期開示（2026年12月時点確認）
+          </p>
+        </div>
+
+        <aside class="hero-snapshot" aria-label="2026年業界ハイライト指標">
+          <div class="hero-snapshot-head">
+            <h2 class="hero-snapshot-title">2026年 勢力図ハイライト</h2>
+            <span class="hero-snapshot-date">AS OF DEC 2026</span>
+          </div>
+          <div class="snapshot-list">
+            <div class="snapshot-item">
+              <span class="snapshot-label">売上高・営業利益 業界首位（初の5,000億超）</span>
+              <span class="snapshot-chain">
+                <span class="chain-dot" style="background:#D93829;"></span>
+                スシロー（F&amp;LC）
+              </span>
+              <div class="snapshot-value">
+                5,153億円
+                <span class="snapshot-sub">営利 515億円（利益率 10.0%）</span>
+              </div>
+            </div>
+
+            <div class="snapshot-item">
+              <span class="snapshot-label">国内店舗数 トップ争い（2026年9月末）</span>
+              <span class="snapshot-chain">
+                <span class="chain-dot" style="background:#1B5E8A;"></span>
+                はま寿司 vs スシロー
+              </span>
+              <div class="snapshot-value">
+                685店 vs 671店
+                <span class="snapshot-sub">はま寿司は半年で海外+95店急増</span>
+              </div>
+            </div>
+
+            <div class="snapshot-item">
+              <span class="snapshot-label">親会社内で「すき家」を初逆転</span>
+              <span class="snapshot-chain">
+                <span class="chain-dot" style="background:#1B5E8A;"></span>
+                グローバルはま寿司
+              </span>
+              <div class="snapshot-value">
+                3,203億円
+                <span class="snapshot-sub">営利 268億円（前期比 +25.4%）</span>
+              </div>
+            </div>
+
+            <div class="snapshot-item">
+              <span class="snapshot-label">高ROE × 鉄壁の財務健全性</span>
+              <span class="snapshot-chain">
+                <span class="chain-dot" style="background:#D97706;"></span>
+                魚べい / 銚子丸
+              </span>
+              <div class="snapshot-value">
+                ROE 19.1% / 71.9%
+                <span class="snapshot-sub">魚べいROE 2位・銚子丸自己資本比率首位</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 1: Master Comparison Matrix -->
+    <section class="section" id="ranking">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 01 · MASTER COMPARISON MATRIX</p>
+            <h2 class="section-title">同業他社 総合比較一覧（並べ替え・絞り込み対応）</h2>
+            <p class="section-desc">
+              「財務・業績」「店舗網・海外」「利用・サービス」の3つの視点で切り替え可能。見出し列をクリックすると自由に昇順・降順ソートできます。
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="segmented-control" role="tablist" aria-label="比較ビュー切替">
+            <button type="button" class="seg-btn view-tab-btn is-active" data-view="financial" id="tab-view-financial">
+              財務・業績ビュー
+            </button>
+            <button type="button" class="seg-btn view-tab-btn" data-view="stores" id="tab-view-stores">
+              店舗網・海外ビュー
+            </button>
+            <button type="button" class="seg-btn view-tab-btn" data-view="service" id="tab-view-service">
+              価格・サービスビュー
+            </button>
+          </div>
+
+          <div class="chip-group" role="group" aria-label="チェーン絞り込み">
+            <button type="button" class="chip filter-chip is-active" data-filter="all" id="filter-all">全6社</button>
+            <button type="button" class="chip filter-chip" data-filter="big3" id="filter-big3">大手3強</button>
+            <button type="button" class="chip filter-chip" data-filter="listed" id="filter-listed">上場専業5社</button>
+            <button type="button" class="chip filter-chip" data-filter="budget" id="filter-budget">110円〜高コスパ</button>
+            <button type="button" class="chip filter-chip" data-filter="gourmet" id="filter-gourmet">高付加価値・グルメ</button>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table class="data-table" id="master-comparison-table">
+              <thead id="comparison-thead"></thead>
+              <tbody id="comparison-tbody"></tbody>
+            </table>
+          </div>
+          <div class="table-footnote" id="comparison-footnote"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Visual Analytics -->
+    <section class="section alt-band" id="charts">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 02 · INTERACTIVE ANALYTICS</p>
+            <h2 class="section-title">売上・利益・店舗数・5期推移をグラフで可視化</h2>
+            <p class="section-desc">
+              指標ボタンや凡例チップを切り替えることで、各社の成長スピード・海外展開比率・収益構造の違いが直感的に見えてきます。
+            </p>
+          </div>
+        </div>
+
+        <div class="charts-grid">
+          <!-- Chart A: Metric Ranking Bar -->
+          <article class="chart-panel is-wide">
+            <div class="chart-panel-head">
+              <div>
+                <h3 class="chart-panel-title">主要指標ランキング比較</h3>
+                <p class="chart-panel-sub">指標を切り替えて6社の順位と差を比較（店舗数モードは国内＋海外の内訳表示）</p>
+              </div>
+              <div class="segmented-control" role="group" aria-label="ランキング指標切替">
+                <button type="button" class="seg-btn bar-metric-btn is-active" data-metric="revenue" id="bar-btn-revenue">売上高</button>
+                <button type="button" class="seg-btn bar-metric-btn" data-metric="operatingProfit" id="bar-btn-op">営業利益</button>
+                <button type="button" class="seg-btn bar-metric-btn" data-metric="operatingMargin" id="bar-btn-margin">営業利益率</button>
+                <button type="button" class="seg-btn bar-metric-btn" data-metric="stores" id="bar-btn-stores">国内外店舗数</button>
+                <button type="button" class="seg-btn bar-metric-btn" data-metric="roe" id="bar-btn-roe">ROE</button>
+                <button type="button" class="seg-btn bar-metric-btn" data-metric="equityRatio" id="bar-btn-equity">自己資本比率</button>
+              </div>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="ranking-bar-canvas" aria-label="主要指標ランキング棒グラフ"></canvas>
+            </div>
+            <p class="chart-insight-note" id="bar-chart-note"></p>
+          </article>
+
+          <!-- Chart B: 5-Year Trend Line -->
+          <article class="chart-panel">
+            <div class="chart-panel-head">
+              <div>
+                <h3 class="chart-panel-title">5期業績推移（FY2022〜FY2026）</h3>
+                <p class="chart-panel-sub">マウスを乗せると年度別の詳細を表示。下部ボタンで企業ごとの表示ON/OFF可能</p>
+              </div>
+              <div class="segmented-control" role="group" aria-label="推移指標切替">
+                <button type="button" class="seg-btn trend-metric-btn is-active" data-metric="revenue" id="trend-btn-revenue">売上高推移</button>
+                <button type="button" class="seg-btn trend-metric-btn" data-metric="operatingProfit" id="trend-btn-op">営業利益推移</button>
+              </div>
+            </div>
+            <div class="canvas-wrap is-tall">
+              <canvas id="trend-line-canvas" aria-label="5期業績推移折れ線グラフ"></canvas>
+              <div class="chart-tooltip" id="trend-tooltip" role="status" aria-live="polite"></div>
+            </div>
+            <div class="chart-legend-row" id="trend-legend" aria-label="表示チェーン切替"></div>
+          </article>
+
+          <!-- Chart C: Strategic Positioning Bubble -->
+          <article class="chart-panel">
+            <div class="chart-panel-head">
+              <div>
+                <h3 class="chart-panel-title">規模 × 収益性 戦略ポジショニングマップ</h3>
+                <p class="chart-panel-sub">横軸＝売上高（億円）／縦軸＝営業利益率（%）／円の大きさ＝総店舗数</p>
+              </div>
+            </div>
+            <div class="canvas-wrap is-tall">
+              <canvas id="bubble-canvas" aria-label="売上高と営業利益率のバブルチャート"></canvas>
+              <div class="chart-tooltip" id="bubble-tooltip" role="status" aria-live="polite"></div>
+            </div>
+            <p class="chart-insight-note">
+              右上の「高収益・グローバル覇者ゾーン」にスシローとはま寿司が位置。左上では魚べいと銚子丸が規模に頼らない高収益モデルを築いています。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Head-to-Head VS Comparator -->
+    <section class="section" id="versus">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 03 · HEAD-TO-HEAD COMPARATOR</p>
+            <h2 class="section-title">2社直接対決（ライバル徹底比較）</h2>
+            <p class="section-desc">
+              気になる2つのチェーンを選ぶと、6軸レーダーチャート・主要KPI対決バー・強み対比・自動サマリーをリアルタイムに生成します。
+            </p>
+          </div>
+        </div>
+
+        <div class="vs-controls-bar">
+          <div class="vs-selectors">
+            <div class="vs-select-wrap">
+              <label for="vs-select-a">チェーン A</label>
+              <select class="select-field" id="vs-select-a"></select>
+            </div>
+            <span class="vs-badge" aria-hidden="true">VS</span>
+            <div class="vs-select-wrap">
+              <label for="vs-select-b">チェーン B</label>
+              <select class="select-field" id="vs-select-b"></select>
+            </div>
+          </div>
+          <div class="vs-presets" id="vs-presets"></div>
+        </div>
+
+        <div class="vs-layout">
+          <div class="vs-card">
+            <h3 class="chart-panel-title" style="margin-bottom:6px;">6軸コンペティティブ・レーダー</h3>
+            <p class="chart-panel-sub" style="margin-bottom:10px;">
+              売上規模・収益性・国内店舗網・海外展開・コスパ・体験DXの総合バランス
+            </p>
+            <div class="canvas-wrap">
+              <canvas id="vs-radar-canvas" aria-label="2社直接比較レーダーチャート"></canvas>
+            </div>
+          </div>
+
+          <div class="vs-card">
+            <h3 class="chart-panel-title" style="margin-bottom:16px;">主要指標ダイレクト対決</h3>
+            <div class="vs-bars-list" id="vs-bars-list"></div>
+          </div>
+        </div>
+
+        <div class="vs-verdict-grid" id="vs-verdict-grid"></div>
+        <div class="vs-summary-callout" id="vs-summary-callout"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 1: HisatorNotebook (PR) -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="68"
+              height="68"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">企業比較・決算PDF・IR資料・学習動画を、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、マインドマップ・ノート・PDF直接書き込み・Word/Excel/PPT編集・広告なしの集中動画プレイヤー・3大AI連携（ChatGPT / Gemini / Claude）と3大AI CLIを統合したオールインワン・ワークスペース。銘柄研究や業界比較の知識整理、資格学習にも最適です。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ＆ミニマップ</li>
+              <li>PDF直接書き込み・Office編集</li>
+              <li>4画面分割ワークスペース</li>
+              <li>3大AI ＆ 3大AI CLI統合</li>
+              <li>広告なし動画学習・317資格対策</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Section 4: Company Deep-Dive Profiles -->
+    <section class="section alt-band" id="profiles">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 04 · COMPANY DEEP-DIVE PROFILES</p>
+            <h2 class="section-title">企業別プロファイル（強み・課題・2026年戦略）</h2>
+            <p class="section-desc">
+              各チェーンのビジネスモデル、独自の強み、直面するリスク、2026年の最新トピック、そして店舗利用時の推しポイントを詳しく解説します。
+            </p>
+          </div>
+        </div>
+
+        <div class="profile-tabs" id="profile-tabs" role="tablist" aria-label="企業プロファイル選択"></div>
+        <article class="profile-stage" id="profile-stage" role="tabpanel"></article>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Recommender / Scene Finder -->
+    <section class="section" id="finder">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 05 · SMART CHAIN FINDER</p>
+            <h2 class="section-title">あなたに最適な回転寿司チェーン診断</h2>
+            <p class="section-desc">
+              重視したいポイント・利用シーン・予算感を選ぶだけで、6社の中から最も相性の良いチェーンTOP3を理由つきで提案します。
+            </p>
+          </div>
+        </div>
+
+        <div class="finder-grid">
+          <div class="finder-controls">
+            <div>
+              <p class="finder-group-label">1. いちばん重視したいポイント</p>
+              <div class="finder-options" id="finder-priority"></div>
+            </div>
+            <div>
+              <p class="finder-group-label">2. 利用シーン・注目視点</p>
+              <div class="finder-options" id="finder-scene"></div>
+            </div>
+            <div>
+              <p class="finder-group-label">3. 1人あたりの予算目安</p>
+              <div class="finder-options" id="finder-budget"></div>
+            </div>
+          </div>
+
+          <div class="finder-results" id="finder-results" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Editorial Industry Insights -->
+    <section class="section alt-band" id="insights">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SECTION 06 · INDUSTRY STRUCTURE &amp; 2026 TRENDS</p>
+            <h2 class="section-title">回転寿司業界の構造と2026年の4大論点</h2>
+            <p class="section-desc">
+              なぜ売上首位の座や利益率にこれほど大きな差が生まれるのか。業界を読み解くうえで押さえておきたい構造的ポイントを整理しました。
+            </p>
+          </div>
+        </div>
+
+        <div class="insights-grid" id="insights-grid"></div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 2: Compact Bottom PR Strip -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="48"
+              height="48"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span style="font-size:0.75rem;color:var(--text-muted);">Windows / Android 対応</span>
+              </div>
+              <h3>業界研究や比較ノートを「思考の地図」に整理しませんか？ — HisatorNotebook</h3>
+              <p>マインドマップ・PDF書き込み・動画メモ・3大AI・4画面分割を1つに統合。無料で始められます。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-indigo btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Site Footer with Live Visitor Counter -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">回転寿司チェーン比較ナビ</span>
+              <span class="brand-sub">Kaiten-Sushi Industry Atlas 2026</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            スシロー・はま寿司・くら寿司・魚べい（元気寿司）・かっぱ寿司・すし銚子丸の業績・店舗網・強み・価格帯を最新IR情報にもとづいて整理・可視化した比較Webサイトです。
+          </p>
+        </div>
+
+        <!-- Visitor Counter Panel -->
+        <div class="visitor-counter-panel" aria-label="来客数カウンター">
+          <div class="vc-box">
+            <span class="vc-box-label">
+              <span class="vc-live-dot" id="vc-status-dot" aria-hidden="true"></span>
+              累計来客数
+            </span>
+            <span class="vc-box-value tabular" id="footer-visitor-count">—</span>
+            <span class="vc-box-note" id="vc-status-note">集計データを読み込み中…</span>
+          </div>
+          <div class="vc-box">
+            <span class="vc-box-label">あなたの訪問回数</span>
+            <span class="vc-box-value tabular" id="personal-visit-count">1</span>
+            <span class="vc-box-note">このブラウザでの累計アクセス</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-sources">
+        <strong>データ出典（一次IR開示資料・2026年12月確認）：</strong>
+        株式会社FOOD &amp; LIFE COMPANIES「2026年9月期 決算短信〔IFRS〕」（2026年11月6日）／
+        株式会社ゼンショーホールディングス「2026年3月期 有価証券報告書」「2027年3月期 第2四半期（中間期）決算短信」（2026年11月12日）／
+        くら寿司株式会社「2025年10月期 決算短信」「2026年10月期 第3四半期決算短信」（2026年9月11日）／
+        株式会社Genki Global Dining Concepts「2026年3月期 決算説明会資料」「2027年3月期 第2四半期決算補足資料」／
+        カッパ・クリエイト株式会社「2026年3月期 決算短信・決算説明資料」／
+        株式会社銚子丸「2026年2月期 決算短信」「2027年2月期業績予想修正」。<br />
+        ※本サイトは情報提供・業界比較を目的としており、特定銘柄の投資勧誘・売買推奨を行うものではありません。店頭価格やサービス内容は店舗立地・時期により変更される場合があります。
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 回転寿司チェーン比較ナビ · Published on GitHub Pages</span>
+        <span>
+          PRパートナー：<a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (hisator-notebook.com)</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Search Modal (Cmd+K / /) -->
+  <div class="modal-backdrop" id="search-modal-backdrop" hidden>
+    <div class="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+      <div class="search-modal-head">
+        <span class="sr-only" id="search-modal-title">クイック検索</span>
+        <input
+          type="search"
+          class="search-input"
+          id="search-modal-input"
+          placeholder="チェーン名・特徴を検索（例：スシロー、デジロー、食べホー、米国、MMD…）"
+          autocomplete="off"
+        />
+        <button type="button" class="icon-btn" id="search-close-btn">閉じる</button>
+      </div>
+      <div class="search-results" id="search-results-list"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./charts.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
