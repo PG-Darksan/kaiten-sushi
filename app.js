@@ -142,7 +142,7 @@
           { key: "action", label: "比較", sortable: false, align: "right" }
         ],
         footnote:
-          "※各社の最新通期IR開示に基づく比較（スシロー＝2026/9期IFRS継続事業、はま寿司＝2026/3期ゼンショーHDセグメント開示、くら寿司＝2025/10期連結［26/10期通期予想は売上2,570億円・営利50億円］、魚べい・元気寿司＝2026/3期連結、かっぱ寿司＝2026/3期連結［デリカ事業139億円含む］、銚子丸＝2026/2期単体）。決算期・会計基準・集計範囲の違いにご留意ください。"
+          "※各社の最新通期IR開示に基づく比較（スシロー＝2026/9期IFRS継続事業、はま寿司＝2026/3期ゼンショーHDセグメント開示、くら寿司＝2025/10期連結［26/10期通期予想は売上2,570億円・営利50億円］、魚べい・元気寿司＝2026/3期連結、かっぱ寿司＝2026/3期連結［デリカ事業139億円含む］、銚子丸＝2026/2期単体）。決算期・会計基準・集計範囲の違いに注意"
       },
       stores: {
         defaultSort: "storesTotal",
@@ -171,7 +171,7 @@
           { key: "specialty", label: "最大の推し・強み", sortable: false, align: "left" }
         ],
         footnote:
-          "※最低価格帯は2026年時点の標準（郊外型）店舗ベース。スシロー・くら寿司・魚べい等は都市型店舗・準都市型店舗で別価格帯を採用しています。"
+          "※最低価格帯は2026年時点の標準（郊外型）店舗ベース。スシロー・くら寿司・魚べい等は都市型店舗・準都市型店舗で別価格帯"
       }
     };
 
@@ -407,12 +407,12 @@
     let currentBarMetric = "revenue";
 
     const BAR_NOTES = {
-      revenue: "スシロー（F&LC）が2026年9月期に業界初の5,000億円を突破。はま寿司が3,203億円でくら寿司（2,451億円）を大きく引き離す2強体制へ。",
-      operatingProfit: "スシロー（515億円）とはま寿司（268億円）の2社で圧倒的な利益創出力。はま寿司は親会社ゼンショー内で「すき家」を初めて上回りました。",
-      operatingMargin: "スシロー10.0%・はま寿司8.4%・銚子丸6.7%・魚べい6.5%と高収益組が並ぶ一方、原材料・人件費高騰の吸収差で下位との開きが鮮明です。",
-      stores: "国内店舗数ははま寿司（685店）とスシロー（671店）が接戦。海外展開はスシロー334店・魚べい（海外FC/豪州含む）444店・はま寿司293店が急伸中。",
-      roe: "資本効率（ROE）ではスシロー31.4%・魚べい19.1%・銚子丸12.1%が優秀。規模の大きい、くら寿司（6.1%）を上回る魚べいの効率経営が際立ちます。",
-      equityRatio: "グルメ回転寿司の銚子丸が自己資本比率71.9%と鉄壁の財務体質。大手チェーンの中ではくら寿司が40.0%でトップを維持しています。"
+      revenue: "スシロー（F&LC）が2026年9月期に業界初の5,000億円を突破。はま寿司が3,203億円でくら寿司（2,451億円）を引き離し2強体制",
+      operatingProfit: "スシロー（515億円）とはま寿司（268億円）の2社が突出。はま寿司は親会社ゼンショー内で「すき家」を初めて上回った",
+      operatingMargin: "スシロー10.0%・はま寿司8.4%・銚子丸6.7%・魚べい6.5%と高収益組が並ぶ一方、原材料・人件費高騰の吸収差で下位との開きが鮮明",
+      stores: "国内店舗数ははま寿司（685店）とスシロー（671店）が接戦。海外展開はスシロー334店・魚べい（海外FC/豪州含む）444店・はま寿司293店が急伸",
+      roe: "資本効率（ROE）はスシロー31.4%・魚べい19.1%・銚子丸12.1%が上位。魚べいは規模の大きいくら寿司（6.1%）を上回る",
+      equityRatio: "グルメ回転寿司の銚子丸が自己資本比率71.9%で最も高い。大手チェーンではくら寿司が40.0%でトップ"
     };
 
     function drawBar() {
@@ -630,7 +630,7 @@
         .join("");
 
       if (a.id === b.id) {
-        summaryEl.innerHTML = `同じチェーンが選択されています。別のチェーンを選ぶと、売上倍率・利益率差・店舗網の違いを自動で比較します。`;
+        summaryEl.innerHTML = `同じチェーンを選択中。別のチェーンを選ぶと、売上倍率・利益率差・店舗網の違いを比較`;
       } else {
         const revRatio = (Math.max(a.revenue, b.revenue) / Math.min(a.revenue, b.revenue)).toFixed(1);
         const revLeader = a.revenue >= b.revenue ? a : b;
@@ -645,7 +645,7 @@
           marginLeader.name
         )}</strong>が<strong>+${marginDiff}pt</strong>優位。国内店舗網では<strong>${escapeHtml(
           domLeader.name
-        )}</strong>が<strong>${domDiff}店</strong>上回っています。`;
+        )}</strong>が<strong>${domDiff}店</strong>上回る`;
       }
     }
 
@@ -821,37 +821,37 @@
         priority: { quality: 45, cospa: 24, family: 32, clean: 30, buffet: 10, artisan: 30 },
         scene: { solo: 26, family: 30, friends: 28, treat: 30, invest: 40 },
         budget: { low: 14, mid: 25, high: 22 },
-        reason: "天然魚にこだわるネタ品質と年200種超のフェア、さらに大型画面「デジロー」によるエンタメ体験と業界首位・営業利益率10%の盤石な事業力が光ります。"
+        reason: "天然魚にこだわるネタ品質と年200種超のフェア、大型画面「デジロー」によるエンタメ体験、業界首位・営業利益率10%の事業力"
       },
       hama: {
         priority: { quality: 30, cospa: 46, family: 28, clean: 34, buffet: 16, artisan: 16 },
         scene: { solo: 34, family: 30, friends: 32, treat: 18, invest: 36 },
         budget: { low: 26, mid: 24, high: 14 },
-        reason: "110円皿の圧倒的ラインナップと全国685店のアクセスの良さ、完全非回転ストレートレーンの快適さに加え、ゼンショー内で「すき家」を超えた急成長も魅力です。"
+        reason: "110円皿の豊富な品揃え、全国685店のアクセスの良さ、完全非回転ストレートレーンの快適さ。ゼンショー内で「すき家」を超える急成長"
       },
       kura: {
         priority: { quality: 28, cospa: 32, family: 46, clean: 34, buffet: 12, artisan: 18 },
         scene: { solo: 22, family: 40, friends: 30, treat: 20, invest: 22 },
         budget: { low: 22, mid: 24, high: 16 },
-        reason: "四大添加物不使用の安心品質と「鮮度くん」、子どもが夢中になる「ビッくらポン！」＆人気コラボでファミリー満足度が抜群。米国NASDAQ上場の海外展開も独自です。"
+        reason: "四大添加物不使用の安心品質と「鮮度くん」、子ども向けの「ビッくらポン！」＆人気コラボでファミリー向き。米国NASDAQ上場の海外展開も独自"
       },
       uobei: {
         priority: { quality: 32, cospa: 38, family: 24, clean: 46, buffet: 14, artisan: 20 },
         scene: { solo: 38, family: 24, friends: 28, treat: 18, invest: 34 },
         budget: { low: 25, mid: 23, high: 14 },
-        reason: "全店「回転しない高速3段レーン」による握りたての清潔感とスピード提供が強み。神明グループの米調達とROE19.1%の高効率経営も高く評価されています。"
+        reason: "全店「回転しない高速3段レーン」による握りたての清潔感とスピード提供が強み。神明グループの米調達とROE19.1%の高効率経営"
       },
       kappa: {
         priority: { quality: 22, cospa: 34, family: 26, clean: 26, buffet: 48, artisan: 12 },
         scene: { solo: 26, family: 26, friends: 38, treat: 14, invest: 14 },
         budget: { low: 22, mid: 24, high: 20 },
-        reason: "大手唯一となる全店実施の食べ放題「食べホー」や1貫55円〜の注文しやすさ、有名店監修ラーメンなどお腹いっぱい楽しみたいシーンで唯一無二の存在です。"
+        reason: "大手唯一の全店実施の食べ放題「食べホー」、1貫55円〜の注文しやすさ、有名店監修ラーメンなど、たくさん食べたい時に向く"
       },
       choushimaru: {
         priority: { quality: 40, cospa: 12, family: 22, clean: 30, buffet: 8, artisan: 48 },
         scene: { solo: 24, family: 26, friends: 20, treat: 42, invest: 30 },
         budget: { low: 8, mid: 18, high: 28 },
-        reason: "カウンター内の職人が目の前で本まぐろ等を握る「劇場型グルメ回転寿司」。自己資本比率71.9%の鉄壁財務と、100円系とは一線を画す満足感が強みです。"
+        reason: "カウンター内の職人が目の前で本まぐろ等を握る「劇場型グルメ回転寿司」。自己資本比率71.9%の財務と、100円系とは違う満足感が強み"
       }
     };
 
@@ -1022,7 +1022,7 @@
               </button>`
             )
             .join("")
-        : `<p style="padding:14px;margin:0;color:var(--text-muted);font-size:0.86rem;">該当するチェーンやキーワードがありません。</p>`;
+        : `<p style="padding:14px;margin:0;color:var(--text-muted);font-size:0.86rem;">該当するチェーンやキーワードなし</p>`;
 
       $$(".search-result-item", resultsEl).forEach((btn) => {
         btn.addEventListener("click", () => {
